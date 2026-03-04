@@ -29,7 +29,7 @@
 
 再打开随文档提供的发送端。接收端地址填`127.0.0.1`，并输入一串信息。是否播放提示音自行决定。  
 点击发送。如果配置正确，将出现以下界面：
-<img width="865" height="426" alt="image" src="https://github.com/user-attachments/assets/488c0c4d-8625-4ba1-b86c-2d8de7cc55a8" />
+<img alt="image" src="https://github.com/user-attachments/assets/488c0c4d-8625-4ba1-b86c-2d8de7cc55a8" />
 
 # 参考资料
 [端口被占用？两步解决端口占用问题-CSDN博客](https://blog.csdn.net/weixin_43530798/article/details/124318641)  
