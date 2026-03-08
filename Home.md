@@ -6,6 +6,7 @@ Welcome to the LAN Message Transmission System (LMTS) wiki!
 1. 发送与接收信息
 1. 常见问题
 1. 开发者文档
+1. 版本历史
 
 # 术语说明
 - 我校/学校 等：指南外北京东路校区
