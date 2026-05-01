@@ -13,7 +13,7 @@
     ```
     并按回车。
 4. 在显示的结果中，先找到“无线局域网适配器 WLAN”字样，再记录 IPv4 地址的值。应为 `192.168.x.x` 的格式。
-<img width="617" height="406" alt="ipconfig 输出结果" src="https://github.com/user-attachments/assets/b30228ec-79ef-4a77-bf6e-c682d4f05ba9" />
+<img alt="ipconfig 输出结果" height="500" src="https://github.com/user-attachments/assets/b30228ec-79ef-4a77-bf6e-c682d4f05ba9" />
 
 
 以上内容从原使用手册中节选。  
@@ -30,7 +30,7 @@
 
 在下方/右侧的文本框中输入信息。  
 如果需要接收端播放提示音，勾选“加急”选项。信息撰写完毕后点击“发送”按钮。
-<img width="1008" height="592" alt="v1.3 版本" src="https://github.com/user-attachments/assets/5ed65cac-4b8a-4734-acc9-5c8992ecdb35" />
+<img alt="v1.3 版本" height="400" src="https://github.com/user-attachments/assets/5ed65cac-4b8a-4734-acc9-5c8992ecdb35" />
 
 
 发送后可能会出现以下情况：
