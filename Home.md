@@ -8,5 +8,6 @@ Welcome to the LAN Message Transmission System (LMTS) wiki!
 1. [开发者文档 Developer guide](https://github.com/Paddy338/LMTS/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3-Developer-guide)
 1. [版本历史 Version history](https://github.com/Paddy338/LMTS/wiki/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2-Version-history)
 
-# 术语说明
+# 术语与符号说明
 - 我校/学校 等：指南外北京东路校区
+- 带`[]`的菜单项：有时需要点击（通常为 Windows 11 中的）
