@@ -1,9 +1,17 @@
 # 系统环境要求 / System requirements
-桌面端：
-- Windows
-- macOS, Linux （未测试）
-
-需要 64 位操作系统
+## 打包版
+- Windows 10 及以上，必须为 64 位操作系统（经本人测试，学校的机房电脑能正常使用，教室大屏的电脑同理）
+## 源代码
+- Windows XP 及以上（Windows 7 电脑上需要安装 Microsoft Visual C++ 2019 Redistributable 运行库；Windows 7 以下不建议使用）
+- MacOS
+- Linux（必须是有 GUI 的操作系统，如 Ubuntu）
+### 依赖项
+先安装 `pyperclip`（v1.3 及以上）、`ttkbootstrap`（v1.5.0 及以上）。
+```
+pip install ttkbootstrap
+pip install pyperclip
+```
+假如在 Linux 上运行，检查一下是否有 tkinter。
 
 # 部署指南 / Deployment guide
   
