@@ -1,7 +1,7 @@
 <p style="background: #fff3cd; border-left: 4px solid #ffc107; color: #856404; padding: 12px 16px; border-radius: 4px; margin: 16px 0;">
     <strong> 注意⚠️ </strong> <br>
     任何人均可以用发送端给任何一台电脑发送信息。收到信息时，请注意鉴别接收端显示的 IP 地址是否为可信的 IP 地址。<br>
-    任何人不得利用此系统向他人（班）发送骚扰信息。
+    任何人不得利用此系统向他人/班级/公共大屏发送骚扰或误导性信息。
 </p>
 
 # 确定 IP 地址
