@@ -6,7 +6,7 @@
 - MacOS
 - Linux（必须是有 GUI 的操作系统，如 Ubuntu）
 ### 依赖项
-先安装 `pyperclip`（v1.3 及以上）、`ttkbootstrap`（v1.5.0 及以上）。
+先安装 `pyperclip`（v1.3 及以上版本中需要）、`ttkbootstrap`（v1.5.0 及以上版本中需要）。
 ```
 pip install ttkbootstrap
 pip install pyperclip
@@ -41,7 +41,7 @@ pip install pyperclip
 
 再打开文件夹中的发送端。接收端地址填 `127.0.0.1`，并输入一串信息。是否加急自行决定。  
 点击发送。如果配置正确，将出现类似以下的界面：
-<img alt="成功接收信息的界面" height="600" src="https://github.com/user-attachments/assets/488c0c4d-8625-4ba1-b86c-2d8de7cc55a8" />
+<img alt="成功接收信息的界面" src="https://github.com/user-attachments/assets/488c0c4d-8625-4ba1-b86c-2d8de7cc55a8" />
 
 建议将 exe 文件内包含的数字签名/证书导入电脑，防止弹出 UAC 警告。打开属性，数字签名->嵌入式签名，选中其中的条目->详细信息->查看证书->安装证书，走完向导（安装在本地计算机，放置在“受信任的根证书颁发机构”）即可。
 
@@ -50,9 +50,9 @@ pip install pyperclip
 1. 打开计算机管理（右击此电脑->[显示更多选项]->管理）。
 2. 在左侧边栏找到“系统工具->任务计划程序”。
 3. 单击“创建基本任务”，填入自定名称。点击下一页。  
-    <img height="421" alt="image" src="https://github.com/user-attachments/assets/1c5895d9-3494-4bb7-89a2-a820767beb68" />
+    <img alt="image" src="https://github.com/user-attachments/assets/1c5895d9-3494-4bb7-89a2-a820767beb68" />
 4. （“触发器”页）选择“当前用户登录时”。  
-    <img width="600" alt="image" src="https://github.com/user-attachments/assets/646d6952-b61e-45dc-ba7e-4e7bc9e3e6b7" />
+    <img alt="image" src="https://github.com/user-attachments/assets/646d6952-b61e-45dc-ba7e-4e7bc9e3e6b7" />
 5. （“操作”页）选择“启动程序”。
 6. 选择或填入接收端（如 `D:\LMTS\接收端.exe`）。
 7. （“完成”页）确认信息无误后点击“完成”。
