@@ -1,6 +1,6 @@
 # 系统环境要求 / System requirements
 ## 打包版
-- Windows 10 及以上，必须为 64 位操作系统（经本人测试，学校的机房电脑能正常使用，教室大屏的电脑同理）
+- Windows 10 及以上，必须为 64 位操作系统
 ## 源代码
 - Windows XP 及以上（Windows 7 电脑上需要安装 Microsoft Visual C++ 2019 Redistributable 运行库；Windows 7 以下不建议使用）
 - MacOS
