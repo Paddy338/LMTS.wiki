@@ -1,10 +1,13 @@
 # 系统环境要求 / System requirements
 ## 打包版
 - Windows 10 及以上，必须为 64 位操作系统
+
 ## 源代码
-- Windows XP 及以上（Windows 7 电脑上需要安装 Microsoft Visual C++ 2019 Redistributable 运行库；Windows 7 以下不建议使用）
-- MacOS
-- Linux（必须是有 GUI 的操作系统，如 Ubuntu）
+- Windows
+  - Windows 7 及以上（Windows 7 电脑上需要安装 Microsoft Visual C++ 2015-2019 Redistributable 运行库）
+- macOS 10.15 及以上
+- Linux（**必须是有 GUI 的发行版**，如 Ubuntu）
+
 ### 依赖项
 先安装 `pyperclip`（v1.3 及以上版本中需要）、`ttkbootstrap`（v1.5.0 及以上版本中需要）。
 ```
