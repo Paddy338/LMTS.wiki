@@ -10,7 +10,7 @@
 4. 一路点击确定。
 
 # 打开可执行文件时弹出 Windows 病毒拦截的弹窗。
-可以忽略它，来自正规渠道的本软件无任何病毒，请放心使用。
+可以忽略它，从仓库下载的该软件无任何病毒，请放心使用。
 
 屏蔽方法：
 1. 将可执行文件中的数字签名导入电脑（如果有）。见 [安装与运行 Installation & Running](https://github.com/Paddy338/LMTS/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E8%BF%90%E8%A1%8C-Installation-&-Running) 页面。

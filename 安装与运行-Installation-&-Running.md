@@ -18,10 +18,9 @@ pip install pyperclip
 
 # 部署指南 / Deployment guide
   
-<div style="background: #fff3cd; border-left: 4px solid #ffc107; color: #856404; padding: 12px 16px; border-radius: 4px; margin: 16px 0;">
- <strong>注意⚠️</strong> <br>
- 建议在部署后，在硬盘还原系统中更新还原点。对于如何更新还原点，请咨询学校电教管理部门。
-</div>
+> [!TIP]部署完成后……
+> 建议在部署后，在硬盘还原系统中更新还原点。对于如何更新还原点，请咨询学校电教管理部门。
+
 
 ## Windows
 > 在随本文档提供的压缩包中，有两个exe文件：
