@@ -18,7 +18,7 @@ pip install pyperclip
 
 # 部署指南 / Deployment guide
   
-> [!TIP]部署完成后……
+> [!TIP]
 > 建议在部署后，在硬盘还原系统中更新还原点。对于如何更新还原点，请咨询学校电教管理部门。
 
 
