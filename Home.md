@@ -1,5 +1,5 @@
 <div align="center">
-    <img align="center" alt="LMTS 应用图标" src=https://github.com/Paddy338/LMTS/blob/main/icons/appicon.ico>
+    <img align="center" alt="LMTS 应用图标" src=images/logo.png>
     </img>
     <br><br>
     <div> 欢迎来到局域网信息传输系统（LMTS）维基！ 
@@ -10,7 +10,7 @@
 
 # 章节 / Chapters
 > [!NOTE]
-> 目录中的链接仅适用于 GitHub Wiki。
+> 目录中的链接仅在 GitHub Wiki 可用。
 1. [使用前须知](https://github.com/Paddy338/LMTS/wiki/%E4%BD%BF%E7%94%A8%E5%89%8D%E9%A1%BB%E7%9F%A5)
     - 安全提示
     - 系统需求
@@ -25,4 +25,4 @@
 
 # 术语与符号说明 / Glossary and Symbols
 - 我校 / 学校 等：指南外北京东路校区
-- 带 `[]` 的菜单项：一般为 Windows 11 中的右键隐藏菜单项，需要点击`显示更多选项`才可看见
+- 带 `[]` 的菜单项：一般为 Windows 11 中的右键隐藏菜单项，需要点击 `显示更多选项` 才可看见
